@@ -1,0 +1,47 @@
+/*
+Theme Name: Marrowby
+Description: Block theme for a fence company. Works with the Marrowby Fence Designer plugin.
+Version: 1.0.0
+Requires at least: 6.6
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+Text Domain: marrowby
+*/
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{--mb-gutter:clamp(1.25rem,4vw,4rem);--mb-head:72px;-webkit-font-smoothing:antialiased}
+:is(h1,h2,h3){text-wrap:balance;overflow-wrap:break-word;min-width:0}
+p{text-wrap:pretty}
+:is(a,button,summary):focus-visible{outline:3px solid var(--wp--preset--color--flag);outline-offset:3px}
+.wp-site-blocks>*{margin-block:0}
+.wp-element-button{display:inline-block;min-height:2.75rem;box-sizing:border-box;border:0;cursor:pointer;transition:background-color .15s}
+.wp-element-button:active{translate:0 1px}
+.mb-header{min-height:72px;box-sizing:border-box}
+.mb-header .wp-block-site-title a{font-size:1.45rem;font-weight:720;font-stretch:112%;letter-spacing:-.03em;text-decoration:none}
+.mb-header .wp-block-navigation a{padding-block:.6rem}
+.mb-header .wp-block-navigation a:hover,.mb-footer a:hover{text-decoration:underline;text-underline-offset:.25em}
+.mb-styles{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:0!important;transition:grid-template-columns .55s cubic-bezier(.2,.8,.2,1)}
+.mb-styles>*{min-width:0;margin:0!important}
+.mb-styles .wp-block-image{margin:0}
+.mb-styles .wp-block-image img{display:block;width:100%;height:clamp(20rem,46vw,40rem);object-fit:cover;object-position:62% 50%}
+.mb-styles h3{margin:1.2rem 0 0}
+.mb-styles p{margin:.35rem 0 0;padding-right:1.5rem;min-width:13rem;max-width:30ch}
+.mb-styles .mb-try{margin-top:.7rem}
+.mb-styles .mb-try a{display:inline-block;padding-block:.5rem;font-weight:620;color:inherit;text-underline-offset:.25em;text-decoration-thickness:2px;text-decoration-color:var(--wp--preset--color--flag)}
+@media (min-width:1000px){.mb-styles:has(>:nth-child(1):is(:hover,:focus-within)){grid-template-columns:1.7fr 1fr 1fr 1fr}.mb-styles:has(>:nth-child(2):is(:hover,:focus-within)){grid-template-columns:1fr 1.7fr 1fr 1fr}.mb-styles:has(>:nth-child(3):is(:hover,:focus-within)){grid-template-columns:1fr 1fr 1.7fr 1fr}.mb-styles:has(>:nth-child(4):is(:hover,:focus-within)){grid-template-columns:1fr 1fr 1fr 1.7fr}}
+.mb-steps{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:0!important}
+.mb-steps>*{min-width:0;margin:0!important}
+.mb-steps .wp-block-image{margin:0}
+.mb-steps img{display:block;width:100%;height:auto;aspect-ratio:1}
+.mb-steps :is(h3,p){padding-inline:var(--mb-pad,0) 1.5rem}
+.mb-steps h3{margin:1.3rem 0 0}
+.mb-steps p{margin:.35rem 0 0;max-width:32ch}
+.mb-steps>:first-child{--mb-pad:var(--mb-gutter)}
+.mb-ask .wp-block-details{margin:0;border-top:1px solid color-mix(in srgb,var(--wp--preset--color--ink) 25%,transparent)}
+.mb-ask .wp-block-details:last-child{border-bottom:1px solid color-mix(in srgb,var(--wp--preset--color--ink) 25%,transparent)}
+.mb-ask summary{padding:1.15rem 0;font-size:1.15rem;font-weight:620;cursor:pointer}
+.mb-ask .wp-block-details p{margin:0 0 1.4rem;max-width:62ch}
+@media (max-width:999px){.mb-styles{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 0!important}.mb-styles .wp-block-image img{height:clamp(15rem,58vw,30rem)}.mb-styles p{min-width:0}}
+@media (max-width:781px){.mb-steps{grid-template-columns:minmax(0,1fr);gap:2.2rem!important}.mb-steps>*{--mb-pad:var(--mb-gutter)}.mb-steps img{aspect-ratio:16/10;object-fit:cover}}
+@media (max-width:520px){.mb-styles{grid-template-columns:minmax(0,1fr)}.mb-styles .wp-block-image img{height:78vw}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
